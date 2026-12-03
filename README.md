@@ -1,58 +1,16 @@
-Ansh Rai – My Portfolio
+# Ansh Rai — Portfolio
 
-Welcome to my personal portfolio website, deployed using GitHub Pages.
+My personal portfolio website, live at **https://anshr0612.github.io/myportfolio-project/**
 
-🌐 **Live Site:** https://anshr0612.github.io/myportfolio-project/
+B.Tech CSE (Data Science) student, developer and content creator from Varanasi, India.
 
----
+## What's on it
 
-## 👨‍💻 About Me
+- About, skills and education
+- Projects: Study Genie, Ekagrata, TravelXpert, MediPath, Interactive Particle System, LeetCode in C++
+- Content: motivation_cartoonz (YouTube) and @thet.echcut (Instagram)
+- Contact: email, LinkedIn, GitHub
 
-I’m **Ansh Rai**, a B.Tech CSE (Data Science) student passionate about coding, web development, and building real projects that make an impact.
+## Tech
 
----
-
-## 🛠️ Tech Stack
-
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-
----
-
-## 📌 Features
-
-✅ Fully responsive design  
-✅ Clean UI/UX  
-✅ Projects showcase  
-✅ About & Contact section
-
----
-
-## 📂 Projects
-
-This portfolio includes a selection of my best work — check them out on the website!
-
-(You can list specific project links here later if you want)
-
----
-
-## 📍 Deployment
-
-This website is deployed using **GitHub Pages**:
-1. Code pushed to GitHub
-2. GitHub Pages enabled from repository settings
-3. Site published live 🎉
-
----
-
-## 📬 Contact Me
-
-📧 Email: *anshr0612@gmail.com*  
-🔗 LinkedIn: *[linkedin.com/in/your-link](https://www.linkedin.com/in/ansh-rai-67a941366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)*  
----
-
-## ⭐ Support
-
-If you like this project, feel free to ⭐ star the repo!
+Plain HTML + CSS, no build step. Deployed with GitHub Pages.
